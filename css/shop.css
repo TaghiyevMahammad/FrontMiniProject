@@ -1,0 +1,34 @@
+/* Shop page */
+.shop {
+  padding: 120px 0;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 80px;
+}
+
+.pagination a {
+  display: block;
+  width: 26px;
+  height: 26px;
+  border-radius: 3px;
+  line-height: 26px;
+  text-align: center;
+}
+
+.pagination .active a {
+  background-color: #dae0e8;
+}
+
+.pagination .pagination-next {
+  background-color: var(--color-heading);
+  color: #fff;
+  font-size: 16px;
+}
+
+.pagination .pagination-next:hover {
+  background-color: var(--color-green);
+}

@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shop | Christ - Christmas Gift Shop</title>
+  <link rel="icon" href="images/favicon.ico">
+
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lora:400,400i,700,700i&display=swap">
+  <link rel="stylesheet" href="vendor/font-awesome/css/font-awesome.min.css">
+  <link rel="stylesheet" href="vendor/ionicons/css/ionicons.min.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/header.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/shop.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="header-top">
+      <div class="container">
+        <div class="header-top-row">
+          <div class="header-social">
+            <a href="#" aria-label="Facebook"><i class="fa fa-facebook"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fa fa-twitter"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fa fa-linkedin"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa fa-instagram"></i></a>
+            <a href="#" aria-label="Pinterest"><i class="fa fa-pinterest-p"></i></a>
+          </div>
+
+          <div class="header-logo">
+            <a href="index.html"><img src="images/logo.png" alt="Christ"></a>
+          </div>
+
+          <ul class="account-menu">
+            <li><a href="#">My Account</a></li>
+            <li><a href="wishlist.html">Wishlist</a></li>
+            <li class="cart-item">
+              <button class="cart-toggle" type="button" aria-label="Cart" aria-expanded="false">
+                <i class="fa fa-shopping-cart"></i><span class="cart-count">0</span>
+              </button>
+
+              <div class="mini-cart">
+                <!-- Filled by js/shop-actions.js -->
+                <div class="mini-cart-items"></div>
+                <p class="mini-cart-total">Total <span>$0</span></p>
+                <a href="cart.html" class="mini-cart-checkout">Check out</a>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="header-nav">
+      <div class="header-bar">
+        <div class="container header-bar-row">
+          <button class="menu-toggle" type="button" aria-label="Menu" aria-expanded="false"><i class="ion-navicon"></i></button>
+
+          <a href="index.html" class="header-bar-logo"><img src="images/logo.png" alt="Christ"></a>
+
+          <nav class="main-menu">
+            <ul class="menu">
+              <li><a href="index.html">home</a></li>
+              <li class="active">
+                <a href="shop.html">shop</a>
+                <button class="sub-menu-toggle" type="button" aria-label="Toggle shop submenu" aria-expanded="false">+</button>
+                <ul class="sub-menu">
+                  <li><a href="shop.html">shop page</a></li>
+                  <li><a href="product-details.html">product details</a></li>
+                </ul>
+              </li>
+              <li><a href="#">about</a></li>
+              <li>
+                <a href="#">pages</a>
+                <button class="sub-menu-toggle" type="button" aria-label="Toggle pages submenu" aria-expanded="false">+</button>
+                <ul class="sub-menu">
+                  <li><a href="cart.html">cart</a></li>
+                  <li><a href="#">checkout</a></li>
+                  <li><a href="wishlist.html">wishlist</a></li>
+                </ul>
+              </li>
+              <li>
+                <a href="#">blog</a>
+                <button class="sub-menu-toggle" type="button" aria-label="Toggle blog submenu" aria-expanded="false">+</button>
+                <ul class="sub-menu">
+                  <li><a href="#">blog page</a></li>
+                  <li><a href="#">blog details</a></li>
+                </ul>
+              </li>
+              <li><a href="contact.html">contact</a></li>
+            </ul>
+          </nav>
+
+          <div class="header-search">
+            <button class="search-toggle" type="button" aria-label="Search" aria-expanded="false"><i class="ion-ios-search-strong"></i></button>
+            <form class="search-form" action="#">
+              <input type="text" placeholder="Search..." aria-label="Search">
+              <button type="submit" aria-label="Submit search"><i class="ion-ios-search-strong"></i></button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Page banner -->
+    <section class="page-banner">
+      <div class="container">
+        <h1>shop page</h1>
+      </div>
+    </section>
+
+    <!-- Products -->
+    <section class="shop">
+      <div class="container">
+        <!-- Filled by js/product-list.js -->
+        <div class="product-grid"></div>
+
+        <ul class="pagination">
+          <li class="active"><a href="#" aria-current="page">1</a></li>
+          <li><a href="#">2</a></li>
+          <li><a href="#">3</a></li>
+          <li><a href="#">4</a></li>
+          <li><a href="#">5</a></li>
+          <li><a href="#">6</a></li>
+          <li><a href="#" class="pagination-next" aria-label="Next page"><i class="fa fa-angle-right"></i></a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-widget">
+          <img src="images/footer-logo.png" alt="Christ">
+          <p>Contrary to popular belief, Lorem Ipsum is nosimply random text. It has roots in a piece of classical Latin literature from 45 BC, making it over Lorem Ipsum is nosimply random text.</p>
+        </div>
+
+        <div class="footer-widget footer-widget--narrow">
+          <h4>Information</h4>
+          <ul>
+            <li><a href="#">About us</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Team member</a></li>
+            <li><a href="#">Clinet</a></li>
+            <li><a href="#">Portfolio</a></li>
+            <li><a href="#">Contact us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-widget footer-widget--narrow">
+          <h4>Categories</h4>
+          <ul>
+            <li><a href="#">Costumes</a></li>
+            <li><a href="#">Lights</a></li>
+            <li><a href="#">Lights</a></li>
+            <li><a href="#">Christmas Trees</a></li>
+            <li><a href="#">Decorations</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-widget">
+          <h4>Contact Us</h4>
+          <ul class="footer-contact">
+            <li><span>Address:</span> ur address goes here,street Crossroad 123</li>
+            <li><span>Phone:</span> +99 859 658 589 . +69 587 456 25</li>
+            <li><span>Eax:</span> +55 784 7585 . + 985 698 586</li>
+            <li><span>Email:</span> christ@email.com</li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="footer-bottom">Powered by <a href="https://hastech.company/">HasTech</a>.</p>
+    </div>
+  </footer>
+
+  <button class="scroll-top" type="button" aria-label="Scroll to top"><i class="fa fa-angle-up"></i></button>
+
+  <script src="js/products.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/product-list.js"></script>
+  <script src="js/shop-actions.js"></script>
+</body>
+</html>
