@@ -1,5 +1,7 @@
 # FrontMiniProject
 
+**Live site:** https://frontminiprojectbymaga.netlify.app/
+
 Christ - Christmas Gift Shop. Responsive gift shop built with plain HTML, CSS and
 JavaScript, based on the
 [Christ template](https://htmldemo.net/christ/christ/index.html).
