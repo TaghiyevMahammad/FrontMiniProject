@@ -1,0 +1,269 @@
+/* Blocks used on more than one page */
+
+/* Section title */
+.section-title {
+  margin-bottom: 60px;
+  text-align: center;
+}
+
+.section-title h1,
+.section-title h2 {
+  padding: 20px 0;
+  background: url("../images/background/section-title.png") no-repeat center;
+  font-size: 36px;
+  line-height: 28px;
+}
+
+.section-title p {
+  max-width: 710px;
+  margin: 20px auto 0;
+  font-size: 17px;
+  line-height: 27px;
+}
+
+/* Page banner */
+.page-banner {
+  padding: 230px 0;
+  background: url("../images/background/page-banner.jpg") no-repeat center / cover;
+  text-align: center;
+}
+
+.page-banner h1 {
+  color: #fff;
+  font-size: 40px;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+/* Product card */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 60px 24px;
+}
+
+.product-image {
+  position: relative;
+  overflow: hidden;
+  border-radius: 5px;
+}
+
+.product-image img {
+  display: block;
+  width: 100%;
+}
+
+.product-wishlist {
+  position: absolute;
+  top: 20px;
+  left: 25px;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background-color: var(--color-heading);
+  color: #fff;
+  font-size: 16px;
+  line-height: 42px;
+  text-align: center;
+}
+
+.product-wishlist:hover,
+.product-wishlist.is-active {
+  background-color: var(--color-green);
+}
+
+.product-label {
+  position: absolute;
+  top: 33px;
+  right: 30px;
+  padding-bottom: 3px;
+  border-bottom: 1px solid var(--color-green);
+  color: var(--color-green);
+  line-height: 12px;
+}
+
+.product-title {
+  padding-top: 21px;
+  font-size: 20px;
+  line-height: 30px;
+}
+
+.product-title a,
+.product-category {
+  display: block;
+}
+
+.product-category {
+  line-height: 20px;
+}
+
+.product-title a:hover,
+.product-category:hover {
+  color: var(--color-green);
+}
+
+.product-price {
+  margin-bottom: 20px;
+  padding-top: 5px;
+  color: var(--color-heading);
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 30px;
+}
+
+.product-button {
+  display: inline-block;
+  height: 36px;
+  padding: 6px 23px;
+  border: 0;
+  border-radius: 5px;
+  background-color: var(--color-heading);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 24px;
+  text-transform: uppercase;
+  vertical-align: top;
+}
+
+.product-button:hover {
+  background-color: var(--color-green);
+}
+
+/* Quantity field with minus and plus buttons */
+.quantity {
+  display: inline-flex;
+  border: 1px solid #b5b5b5;
+  border-radius: 4px;
+}
+
+.quantity button {
+  width: 30px;
+  height: 38px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--color-text);
+  font-size: 16px;
+}
+
+.quantity button:hover {
+  color: var(--color-green);
+}
+
+.quantity input {
+  width: 36px;
+  height: 38px;
+  padding: 7px 5px;
+  border: 0;
+  background: none;
+  color: var(--color-text);
+  font-size: 14px;
+  text-align: center;
+}
+
+/* Shown instead of an empty list or a missing product */
+.empty-message {
+  text-align: center;
+}
+
+.empty-message p {
+  margin-bottom: 20px;
+  font-size: 18px;
+}
+
+/* Scroll to top button */
+.scroll-top {
+  position: fixed;
+  right: 40px;
+  bottom: 40px;
+  z-index: 98;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  overflow: hidden;
+  border: 0;
+  background-color: var(--color-green);
+  color: #fff;
+  font-size: 24px;
+  line-height: 40px;
+  opacity: 0;
+  visibility: hidden;
+}
+
+.scroll-top.is-visible {
+  opacity: 1;
+  visibility: visible;
+}
+
+.scroll-top i {
+  display: block;
+  line-height: 40px;
+}
+
+.scroll-top:hover i {
+  animation: arrow-up 1s infinite;
+}
+
+@keyframes arrow-up {
+  from {
+    opacity: 0;
+    transform: translateY(100%);
+  }
+}
+
+@media (max-width: 1600px) {
+  .page-banner {
+    padding: 150px 0;
+  }
+}
+
+@media (max-width: 991px) {
+  .page-banner {
+    padding: 120px 0;
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 767px) {
+  .section-title h1,
+  .section-title h2 {
+    font-size: 30px;
+  }
+
+  .page-banner {
+    padding: 100px 0;
+  }
+
+  .page-banner h1 {
+    font-size: 24px;
+  }
+
+  .product-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .scroll-top {
+    display: none;
+  }
+}
+
+@media (max-width: 479px) {
+  .section-title h1,
+  .section-title h2 {
+    font-size: 24px;
+  }
+
+  .page-banner {
+    padding: 60px 0;
+  }
+
+  .page-banner h1 {
+    font-size: 18px;
+  }
+}
